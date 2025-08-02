@@ -9,15 +9,14 @@ import { useCart } from '@/contexts/CartContext';
 import { Cart } from './Cart';
 import { Sheet, SheetTrigger, SheetContent } from './ui/sheet';
 import { useState } from 'react';
+import { useAuth } from '@/contexts/AuthContext';
 
-interface HeaderProps {
-    searchQuery: string;
-    setSearchQuery: (query: string) => void;
-}
 
-export function Header({ searchQuery, setSearchQuery }: HeaderProps) {
+export function Header() {
   const { cartCount } = useCart();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const { isAuthenticated } = useAuth();
+  const [searchQuery, setSearchQuery] = useState('');
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
@@ -75,8 +74,16 @@ export function Header({ searchQuery, setSearchQuery }: HeaderProps) {
                   </Link>
                 </div>
                 <nav className="mt-8 flex-grow flex flex-col gap-4">
-                  <Link href="/login" onClick={() => setIsMobileMenuOpen(false)} className="text-lg font-medium text-foreground hover:text-primary transition-colors">Login</Link>
-                  <Link href="/register" onClick={() => setIsMobileMenuOpen(false)} className="text-lg font-medium text-foreground hover:text-primary transition-colors">Register</Link>
+                  {!isAuthenticated ? (
+                    <>
+                      <Link href="/login" onClick={() => setIsMobileMenuOpen(false)} className="text-lg font-medium text-foreground hover:text-primary transition-colors">Login</Link>
+                      <Link href="/register" onClick={() => setIsMobileMenuOpen(false)} className="text-lg font-medium text-foreground hover:text-primary transition-colors">Register</Link>
+                    </>
+                  ) : (
+                     <div className="text-lg font-medium text-foreground">
+                       <UserNav />
+                     </div>
+                  )}
                    <Sheet>
                     <SheetTrigger asChild>
                         <Button variant="outline" className="w-full justify-start text-lg font-medium">
