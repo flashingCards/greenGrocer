@@ -6,7 +6,7 @@ export const products: Product[] = [
     name: 'Organic Avocados',
     price: 4.99,
     category: 'Fruits & Vegetables',
-    image: 'https://placehold.co/300x300/A7D1AB/4F4F4F.png',
+    image: 'https://placehold.co/300x300.png',
     stock: 50,
     description: 'Fresh, creamy, and packed with nutrients. Perfect for toast or guacamole.'
   },
@@ -15,7 +15,7 @@ export const products: Product[] = [
     name: 'Artisanal Sourdough Bread',
     price: 5.49,
     category: 'Bakery',
-    image: 'https://placehold.co/300x300/A7D1AB/4F4F4F.png',
+    image: 'https://placehold.co/300x300.png',
     stock: 30,
     description: 'Crusty on the outside, soft on the inside. Baked fresh daily.'
   },
@@ -24,7 +24,7 @@ export const products: Product[] = [
     name: 'Free-Range Eggs',
     price: 6.29,
     category: 'Dairy & Eggs',
-    image: 'https://placehold.co/300x300/A7D1AB/4F4F4F.png',
+    image: 'https://placehold.co/300x300.png',
     stock: 100,
     description: 'A dozen large brown eggs from happy, free-roaming chickens.'
   },
@@ -33,7 +33,7 @@ export const products: Product[] = [
     name: 'Grass-Fed Ground Beef',
     price: 9.99,
     category: 'Meat & Seafood',
-    image: 'https://placehold.co/300x300/A7D1AB/4F4F4F.png',
+    image: 'https://placehold.co/300x300.png',
     stock: 25,
     description: '1lb of 90% lean grass-fed ground beef. Rich flavor and high quality.'
   },
@@ -42,7 +42,7 @@ export const products: Product[] = [
     name: 'Organic Strawberries',
     price: 5.99,
     category: 'Fruits & Vegetables',
-    image: 'https://placehold.co/300x300/A7D1AB/4F4F4F.png',
+    image: 'https://placehold.co/300x300.png',
     stock: 40,
     description: 'Sweet and juicy organic strawberries, perfect for snacks or desserts.'
   },
@@ -51,7 +51,7 @@ export const products: Product[] = [
     name: 'Whole Milk',
     price: 3.99,
     category: 'Dairy & Eggs',
-    image: 'https://placehold.co/300x300/A7D1AB/4F4F4F.png',
+    image: 'https://placehold.co/300x300.png',
     stock: 60,
     description: 'One gallon of fresh, pasteurized whole milk.'
   },
@@ -60,7 +60,7 @@ export const products: Product[] = [
     name: 'Whole Wheat Bread',
     price: 4.50,
     category: 'Bakery',
-    image: 'https://placehold.co/300x300/A7D1AB/4F4F4F.png',
+    image: 'https://placehold.co/300x300.png',
     stock: 50,
     description: 'A healthy and delicious loaf of whole wheat bread.'
   },
@@ -69,7 +69,7 @@ export const products: Product[] = [
     name: 'Wild-Caught Salmon Fillet',
     price: 14.99,
     category: 'Meat & Seafood',
-    image: 'https://placehold.co/300x300/A7D1AB/4F4F4F.png',
+    image: 'https://placehold.co/300x300.png',
     stock: 20,
     description: 'Fresh, flavorful, and rich in Omega-3s. Sold per pound.'
   }
