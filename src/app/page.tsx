@@ -27,7 +27,7 @@ export default function Home() {
           </p>
         </section>
 
-        <section className="container mx-auto py-8">
+        <section className="container mx-auto py-8 px-4 sm:px-6 lg:px-8">
             <div className="flex flex-wrap justify-center gap-2 mb-8">
                 {categories.map(category => (
                     <Button 
