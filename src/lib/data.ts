@@ -15,7 +15,7 @@ export const products: Product[] = [
     name: 'All-Purpose Flour',
     price: 3.49,
     category: 'Pantry Staples',
-    image: 'https://i.ndtvimg.com/mt/cooks/2014-11/flour.jpg',
+    image: 'https://www.bakerykart.com/upload/large/RH-APF-1.jpg',
     stock: 40,
     description: '1kg bag of versatile all-purpose flour for baking and cooking.'
   },
