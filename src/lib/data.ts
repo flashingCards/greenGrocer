@@ -6,7 +6,7 @@ export const products: Product[] = [
     name: 'Basmati Rice',
     price: 8.99,
     category: 'Grains & Pulses',
-    image: 'https://placehold.co/300x300.png',
+    image: 'https://bsmedia.business-standard.com/_media/bs/img/article/2022-03/21/full/1647851191-8337.jpg',
     stock: 50,
     description: 'Long-grain aromatic rice, perfect for a variety of dishes.'
   },
@@ -15,7 +15,7 @@ export const products: Product[] = [
     name: 'All-Purpose Flour',
     price: 3.49,
     category: 'Pantry Staples',
-    image: 'https://placehold.co/300x300.png',
+    image: 'https://i.ndtvimg.com/mt/cooks/2014-11/flour.jpg',
     stock: 40,
     description: '1kg bag of versatile all-purpose flour for baking and cooking.'
   },
@@ -24,7 +24,7 @@ export const products: Product[] = [
     name: 'Red Lentils',
     price: 2.99,
     category: 'Grains & Pulses',
-    image: 'https://placehold.co/300x300.png',
+    image: 'https://veggiedesserts.com/wp-content/uploads/2023/10/red-lentils-square.jpg',
     stock: 100,
     description: '1lb of nutritious red lentils, great for soups and stews.'
   },
@@ -33,7 +33,7 @@ export const products: Product[] = [
     name: 'Fresh Vegetable Box',
     price: 15.99,
     category: 'Fruits & Vegetables',
-    image: 'https://placehold.co/300x300.png',
+    image: 'https://www.sowfresh.in/cdn/shop/products/veg-box_1000x1000.png?v=1627879416',
     stock: 25,
     description: 'A weekly assortment of fresh, seasonal organic vegetables.'
   },
@@ -42,7 +42,7 @@ export const products: Product[] = [
     name: 'Seasonal Fruit Basket',
     price: 12.99,
     category: 'Fruits & Vegetables',
-    image: 'https://placehold.co/300x300.png',
+    image: 'https://cdn.dotpe.in/longtail/store-items/2490120/DRirmiBJ.jpeg',
     stock: 30,
     description: 'A delightful mix of the freshest seasonal fruits available.'
   },
@@ -51,7 +51,7 @@ export const products: Product[] = [
     name: 'Organic Whole Milk',
     price: 3.99,
     category: 'Dairy & Eggs',
-    image: 'https://placehold.co/300x300.png',
+    image: 'https://www.mcqueensdairies.co.uk/wp-content/uploads/2024/10/McQueens-Dairies-Fresh-Organic-Whole-Milk-2-Litre-Carton-2-mcqueensdairies.co_.uk_.jpg',
     stock: 60,
     description: 'One gallon of fresh, pasteurized organic whole milk.'
   },
@@ -60,7 +60,7 @@ export const products: Product[] = [
     name: 'Free-Range Brown Eggs',
     price: 5.29,
     category: 'Dairy & Eggs',
-    image: 'https://placehold.co/300x300.png',
+    image: 'https://farmmadefoods.com/cdn/shop/files/24-eggs_eeadc099-be2d-4c50-a0a7-8368da1960aa.png?v=1695897084',
     stock: 80,
     description: 'A dozen large brown eggs from happy, free-roaming chickens.'
   },
@@ -69,7 +69,7 @@ export const products: Product[] = [
     name: 'Artisanal Sourdough Bread',
     price: 5.49,
     category: 'Bakery',
-    image: 'https://placehold.co/300x300.png',
+    image: 'https://daddioskitchen.com/wp-content/uploads/2022/12/IMG-4832.jpg',
     stock: 50,
     description: 'Crusty on the outside, soft on the inside. Baked fresh daily.'
   }
