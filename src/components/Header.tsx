@@ -7,27 +7,37 @@ import { Input } from '@/components/ui/input';
 import { UserNav } from './UserNav';
 import { useCart } from '@/contexts/CartContext';
 import { Cart } from './Cart';
-import { Sheet, SheetTrigger, SheetContent, SheetClose } from './ui/sheet';
+import { Sheet, SheetTrigger, SheetContent } from './ui/sheet';
 import { useState } from 'react';
 
-export function Header() {
+interface HeaderProps {
+    searchQuery: string;
+    setSearchQuery: (query: string) => void;
+}
+
+export function Header({ searchQuery, setSearchQuery }: HeaderProps) {
   const { cartCount } = useCart();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b bg-background/95 px-6 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-16 items-center">
-        <div className="mr-4 flex items-center gap-4">
+    <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+      <div className="container mx-auto flex h-16 items-center px-6">
+        <div className="mr-4 items-center gap-4 hidden sm:flex">
           <Link href="/" className="flex items-center space-x-2">
             <Leaf className="h-6 w-6 text-primary" />
-            <span className="hidden font-bold font-headline text-lg sm:inline-block">Green Grocer</span>
+            <span className="font-bold font-headline text-lg hidden sm:inline-block">Green Grocer</span>
           </Link>
         </div>
 
         <div className="flex flex-1 items-center justify-center">
           <div className="relative w-full max-w-sm">
             <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
-            <Input placeholder="Search products..." className="pl-10" />
+            <Input 
+                placeholder="Search products..." 
+                className="pl-10" 
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+            />
           </div>
         </div>
 
@@ -67,8 +77,7 @@ export function Header() {
                 <nav className="mt-8 flex-grow flex flex-col gap-4">
                   <Link href="/login" onClick={() => setIsMobileMenuOpen(false)} className="text-lg font-medium text-foreground hover:text-primary transition-colors">Login</Link>
                   <Link href="/register" onClick={() => setIsMobileMenuOpen(false)} className="text-lg font-medium text-foreground hover:text-primary transition-colors">Register</Link>
-                </nav>
-                 <Sheet>
+                   <Sheet>
                     <SheetTrigger asChild>
                         <Button variant="outline" className="w-full justify-start text-lg font-medium">
                             <ShoppingBag className="mr-2 h-5 w-5" />
@@ -77,6 +86,7 @@ export function Header() {
                     </SheetTrigger>
                     <Cart />
                 </Sheet>
+                </nav>
               </div>
             </SheetContent>
           </Sheet>

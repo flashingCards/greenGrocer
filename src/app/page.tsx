@@ -11,14 +11,15 @@ import type { Product } from '@/types';
 
 export default function Home() {
   const [selectedCategory, setSelectedCategory] = useState('All');
+  const [searchQuery, setSearchQuery] = useState('');
 
-  const filteredProducts = selectedCategory === 'All' 
-    ? products 
-    : products.filter(p => p.category === selectedCategory);
+  const filteredProducts = products
+    .filter(p => selectedCategory === 'All' || p.category === selectedCategory)
+    .filter(p => p.name.toLowerCase().includes(searchQuery.toLowerCase()));
 
   return (
     <div className="flex flex-col min-h-screen">
-      <Header />
+      <Header searchQuery={searchQuery} setSearchQuery={setSearchQuery} />
       <main className="flex-grow">
         <section className="text-center py-12 px-4 bg-gradient-to-b from-primary/10 to-background">
           <h1 className="text-4xl md:text-5xl font-bold font-headline text-primary-foreground tracking-tight">Fresh Groceries, Delivered Fast</h1>
