@@ -21,13 +21,13 @@ export function Header() {
               <span className="font-bold font-headline text-lg">Green Grocer</span>
             </Link>
         </div>
-        <div className="flex flex-1 items-center justify-center">
+        <div className="flex flex-1 items-center justify-center px-4">
           <div className="relative w-full max-w-sm">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
             <Input placeholder="Search products..." className="pl-10" />
           </div>
         </div>
-        <div className="flex items-center justify-end gap-2">
+        <div className="hidden sm:flex items-center justify-end gap-2">
             <UserNav />
             <Sheet>
               <SheetTrigger asChild>
