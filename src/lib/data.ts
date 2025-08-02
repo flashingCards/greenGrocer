@@ -11,15 +11,6 @@ export const products: Product[] = [
     description: 'Long-grain aromatic rice, perfect for a variety of dishes.'
   },
   {
-    id: '2',
-    name: 'All-Purpose Flour',
-    price: 3.49,
-    category: 'Pantry Staples',
-    image: 'https://www.biggerbolderbaking.com/wp-content/uploads/2021/02/1C5A9856-scaled.jpg',
-    stock: 40,
-    description: '1kg bag of versatile all-purpose flour for baking and cooking.'
-  },
-  {
     id: '3',
     name: 'Red Lentils',
     price: 2.99,
